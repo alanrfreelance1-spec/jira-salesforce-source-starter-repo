@@ -1,0 +1,24 @@
+# Salesforce local state
+.sf/
+.sfdx/
+.localdevserver/
+
+# Node/dependency output
+node_modules/
+coverage/
+.nyc_output/
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/.history/
+
+# Local auth/secrets
+*.local.json
+*.secret
+*.key
+.env
+.env.*
+
+# Generated packages
+*.zip

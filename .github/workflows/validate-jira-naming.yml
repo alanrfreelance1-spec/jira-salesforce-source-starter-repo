@@ -1,0 +1,22 @@
+name: Validate Jira Naming
+
+on:
+  pull_request:
+    types: [opened, edited, synchronize, reopened]
+
+jobs:
+  validate-jira-key:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Validate branch and PR title include Jira key
+        run: |
+          echo "Branch: ${{ github.head_ref }}"
+          echo "PR Title: ${{ github.event.pull_request.title }}"
+          if [[ ! "${{ github.head_ref }}" =~ [A-Z]+-[0-9]+ ]]; then
+            echo "Branch name must include a Jira issue key such as DTB-715"
+            exit 1
+          fi
+          if [[ ! "${{ github.event.pull_request.title }}" =~ [A-Z]+-[0-9]+ ]]; then
+            echo "Pull request title must include a Jira issue key such as DTB-715"
+            exit 1
+          fi

@@ -1,0 +1,258 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Package xmlns="http://soap.sforce.com/2006/04/metadata">
+    <types>
+        <members>North_American_Sales_Path.animationRule</members>
+        <name>AnimationRule</name>
+    </types>
+    <types>
+        <members>ContactAndLeadSearch</members>
+        <members>TestOpportunityChangeTrigger</members>
+        <name>ApexClass</name>
+    </types>
+    <types>
+        <members>ClosedOpportunityTrigger</members>
+        <members>OpportunityChangeTrigger</members>
+        <members>OrderEventTrigger</members>
+        <name>ApexTrigger</name>
+    </types>
+    <types>
+        <members>standard__LightningSales</members>
+        <members>standard__LightningSalesConsole</members>
+        <members>standard__Sales</members>
+        <members>standard__SalesCloudMobile</members>
+        <members>standard__SalesforceCMS</members>
+        <name>CustomApplication</name>
+    </types>
+    <types>
+        <members>Account</members>
+        <members>AccountTeamMember</members>
+        <members>Asset</members>
+        <members>AssetAction</members>
+        <members>AssetActionSource</members>
+        <members>Campaign</members>
+        <members>CampaignMember</members>
+        <members>CartDeliveryGroup</members>
+        <members>CartDeliveryGroupMethod</members>
+        <members>CartItem</members>
+        <members>ConsumptionRate</members>
+        <members>Contact</members>
+        <members>Contract</members>
+        <members>ContractContactRole</members>
+        <members>ContractLineItem</members>
+        <members>CreditMemo</members>
+        <members>CreditMemoInvApplication</members>
+        <members>CreditMemoLine</members>
+        <members>DandBCompany</members>
+        <members>FulfillmentOrder</members>
+        <members>FulfillmentOrderItemAdjustment</members>
+        <members>FulfillmentOrderItemTax</members>
+        <members>FulfillmentOrderLineItem</members>
+        <members>InventoryItemReservation</members>
+        <members>Invoice</members>
+        <members>InvoiceLine</members>
+        <members>Lead</members>
+        <members>LeadCleanInfo</members>
+        <members>MessagingEndUser</members>
+        <members>MessagingSession</members>
+        <members>Opportunity</members>
+        <members>OpportunityCompetitor</members>
+        <members>OpportunityContactRole</members>
+        <members>OpportunityLineItem</members>
+        <members>OpportunityRelatedDeleteLog</members>
+        <members>Order</members>
+        <members>OrderItem</members>
+        <members>Order_Event__e</members>
+        <members>PartnerFundRequest</members>
+        <members>PaymentCredit</members>
+        <members>PaymentLineInvoice</members>
+        <members>Pricebook2</members>
+        <members>PricebookEntry</members>
+        <members>Product2</members>
+        <members>ProductAttribute</members>
+        <members>ProductAttributeSetProduct</members>
+        <members>ProductCatalog</members>
+        <members>ProductCategory</members>
+        <members>ProductCategoryProduct</members>
+        <members>ProductConsumptionSchedule</members>
+        <members>Promotion</members>
+        <members>PromotionQualifier</members>
+        <members>PromotionSegmentSalesStore</members>
+        <members>PromotionTarget</members>
+        <members>Quote</members>
+        <members>QuoteLineItem</members>
+        <members>RecordAction</members>
+        <members>ReturnOrder</members>
+        <members>ReturnOrderItemAdjustment</members>
+        <members>ReturnOrderItemTax</members>
+        <members>ReturnOrderLineItem</members>
+        <members>SalesStore</members>
+        <members>Seller</members>
+        <members>SfdcPartnerSbscrOffer</members>
+        <members>Shipment</members>
+        <members>ShipmentItem</members>
+        <members>TrialEnvironmentSignup</members>
+        <members>UserProvisioningRequest</members>
+        <members>WebCart</members>
+        <members>WebStore</members>
+        <members>WebStoreCatalog</members>
+        <members>WorkOrder</members>
+        <members>WorkOrderLineItem</members>
+        <members>WorkPlan</members>
+        <members>WorkPlanTemplate</members>
+        <members>WorkPlanTemplateEntry</members>
+        <members>WorkStep</members>
+        <members>WorkType</members>
+        <name>CustomObject</name>
+    </types>
+    <types>
+        <members>unfiled$public/Approve_Opportunity_Discount</members>
+        <members>unfiled$public/MarketingProductInquiryResponse</members>
+        <members>unfiled$public/SalesNewCustomerEmail</members>
+        <members>unfiled$public/SalesforceSchedulerCancelApptEmailTemplate</members>
+        <members>unfiled$public/SalesforceSchedulerCreateApptEmailTemplate</members>
+        <members>unfiled$public/SalesforceSchedulerGroupApptEmailTemplate</members>
+        <members>unfiled$public/SalesforceSchedulerModifyApptEmailTemplate</members>
+        <name>EmailTemplate</name>
+    </types>
+    <types>
+        <members>Campaign_Lightning_Page.flexipage</members>
+        <members>LightningSalesConsole_UtilityBar.flexipage</members>
+        <members>LightningSales_UtilityBar.flexipage</members>
+        <members>MediaAdSalesManagement_UtilityBar.flexipage</members>
+        <members>New_Opportunity_Page.flexipage</members>
+        <members>Opportunity_Record_Page.flexipage</members>
+        <members>SalesCloudMobile_UtilityBar.flexipage</members>
+        <members>Sales_Home.flexipage</members>
+        <name>FlexiPage</name>
+    </types>
+    <types>
+        <members>Add_Generator_Product_to_Named_Opps</members>
+        <members>Check_New_Lead_for_Matching_Account</members>
+        <members>Create_Child_Campaign</members>
+        <members>Opportunity_Stage_to_Qualification</members>
+        <members>Price_Quote_Approval</members>
+        <members>Review_Opportunity_with_Account_Owner</members>
+        <members>Subflow_Create_Generator_Opp_Product</members>
+        <name>Flow</name>
+    </types>
+    <types>
+        <members>Lead_Routing.group</members>
+        <name>Group</name>
+    </types>
+    <types>
+        <members>Account-Account %28Sales%29 Layout</members>
+        <members>Campaign-Campaign Layout</members>
+        <members>CampaignMember-Campaign Member Page Layout</members>
+        <members>Contact-Contact %28Sales%29 Layout</members>
+        <members>Contract-Contract Layout</members>
+        <members>ContractLineItem-Contract Line Item Layout</members>
+        <members>CreditMemo-Credit Memo Layout</members>
+        <members>CreditMemoLine-Credit Memo Line Layout</members>
+        <members>FulfillmentOrder-Fulfillment Order Layout</members>
+        <members>FulfillmentOrderItemAdjustment-Fulfillment Order Item Adjustment Layout</members>
+        <members>FulfillmentOrderItemTax-Fulfillment Order Item Tax Layout</members>
+        <members>FulfillmentOrderLineItem-Fulfillment Order Product Layout</members>
+        <members>Invoice-Invoice Layout</members>
+        <members>InvoiceLine-Invoice Line Layout</members>
+        <members>Lead-Lead %28Marketing%29 Layout</members>
+        <members>Lead-Lead %28Sales%29 Layout</members>
+        <members>Lead-Lead %28Support%29 Layout</members>
+        <members>Lead-Lead Layout</members>
+        <members>Opportunity-Opportunity %28Marketing%29 Layout</members>
+        <members>Opportunity-Opportunity %28Sales%29 Layout</members>
+        <members>Opportunity-Opportunity %28Support%29 Layout</members>
+        <members>Opportunity-Opportunity Layout</members>
+        <members>OpportunityLineItem-Opportunity Product Layout</members>
+        <members>Order-Order Layout</members>
+        <members>OrderItem-Order Product Layout</members>
+        <members>PaymentLineInvoice-Payment Line Invoice Layout</members>
+        <members>Pricebook2-Price Book Layout</members>
+        <members>PricebookEntry-Price Book Entry Layout</members>
+        <members>Product2-Product Layout</members>
+        <members>ProductConsumptionSchedule-Product Consumption Schedule Layout</members>
+        <members>Quote-Quote Layout</members>
+        <members>QuoteLineItem-Quote Line Item Layout</members>
+        <members>ReturnOrder-Return Order Layout</members>
+        <members>ReturnOrderItemAdjustment-Return Order Item Adjustment Layout</members>
+        <members>ReturnOrderItemTax-Return Order Item Tax Layout</members>
+        <members>ReturnOrderLineItem-Return Order Line Item Layout</members>
+        <members>WorkOrder-Work Order Layout</members>
+        <members>WorkOrderLineItem-Work Order Line Item Layout</members>
+        <name>Layout</name>
+    </types>
+    <types>
+        <members>North_American_Sales_Path.pathAssistant</members>
+        <name>PathAssistant</name>
+    </types>
+    <types>
+        <members>Sales_Contracts.permissionset</members>
+        <members>Sales_Orders.permissionset</members>
+        <name>PermissionSet</name>
+    </types>
+    <types>
+        <members>ContractManager.profile</members>
+        <members>Custom%3A Sales Profile.profile</members>
+        <members>Minimum Access - Salesforce.profile</members>
+        <members>Sales User.profile</members>
+        <members>Salesforce API Only System Integrations.profile</members>
+        <name>Profile</name>
+    </types>
+    <types>
+        <members>ChannelSalesTeam.role</members>
+        <members>DirectorChannelSales.role</members>
+        <members>DirectorDirectSales.role</members>
+        <members>EasternSalesTeam.role</members>
+        <members>SVPSalesMarketing.role</members>
+        <members>Sales_Engineer.role</members>
+        <members>VPInternationalSales.role</members>
+        <members>VPNorthAmericanSales.role</members>
+        <members>WesternSalesTeam.role</members>
+        <name>Role</name>
+    </types>
+    <types>
+        <members>Campaign.sharingRules</members>
+        <members>CleanLeadBackup.sharingRules</members>
+        <members>CreditMemo.sharingRules</members>
+        <members>FulfillmentOrder.sharingRules</members>
+        <members>Invoice.sharingRules</members>
+        <members>Lead.sharingRules</members>
+        <members>Opportunity.sharingRules</members>
+        <members>Order.sharingRules</members>
+        <members>Product2.sharingRules</members>
+        <members>ProductCatalog.sharingRules</members>
+        <members>ReturnOrder.sharingRules</members>
+        <members>WorkOrder.sharingRules</members>
+        <name>SharingRules</name>
+    </types>
+    <types>
+        <members>CampaignMemberStatus.standardValueSet</members>
+        <members>CampaignStatus.standardValueSet</members>
+        <members>CampaignType.standardValueSet</members>
+        <members>ContractContactRole.standardValueSet</members>
+        <members>ContractStatus.standardValueSet</members>
+        <members>LeadSource.standardValueSet</members>
+        <members>LeadStatus.standardValueSet</members>
+        <members>OpportunityStage.standardValueSet</members>
+        <members>OpportunityType.standardValueSet</members>
+        <members>OrderStatus.standardValueSet</members>
+        <members>Product2Family.standardValueSet</members>
+        <members>QuoteStatus.standardValueSet</members>
+        <members>ReturnOrderLineItemProcessPlan.standardValueSet</members>
+        <members>ReturnOrderLineItemReasonForRejection.standardValueSet</members>
+        <members>ReturnOrderLineItemReasonForReturn.standardValueSet</members>
+        <members>ReturnOrderLineItemRepaymentMethod.standardValueSet</members>
+        <members>ReturnOrderShipmentType.standardValueSet</members>
+        <members>ReturnOrderStatus.standardValueSet</members>
+        <members>SalesTeamRole.standardValueSet</members>
+        <members>WorkOrderLineItemStatus.standardValueSet</members>
+        <members>WorkOrderPriority.standardValueSet</members>
+        <members>WorkOrderStatus.standardValueSet</members>
+        <name>StandardValueSet</name>
+    </types>
+    <types>
+        <members>Lead.workflow</members>
+        <members>Opportunity.workflow</members>
+        <name>Workflow</name>
+    </types>
+    <version>67.0</version>
+</Package>

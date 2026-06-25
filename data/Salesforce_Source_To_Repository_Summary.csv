@@ -1,0 +1,8 @@
+Suggested Repository,Component Count,Primary Source Areas
+integration-api-services,34,aura | classes | corsWhitelistOrigins | customPermissions | fieldRestrictionRules | layouts | lwc | messageChannels | namedCredentials | objects | pages | permissionsets
+reporting-dashboard-packages,118,applications | dashboards | flowDefinitions | flows | layouts | objects | profiles | reportTypes | reports | settings | sharingRules | transactionSecurityPolicies
+salesforce-core-platform,938,apexEmailNotifications | appMenus | applications | approvalProcesses | aura | classes | components | contentassets | duplicateRules | email | flexipages | flowDefinitions
+salesforce-experience-cloud-portals,179,applications | audience | aura | brandingSets | classes | communities | components | cspTrustedSites | email | experiences | flexipages | layouts
+salesforce-sales-cpq-revenue,246,animationRules | appMenus | applications | approvalProcesses | classes | duplicateRules | email | flexipages | flowDefinitions | flows | groups | layouts
+salesforce-sample-learning-apps,314,applications | classes | contentassets | flexipages | flowDefinitions | flows | layouts | lwc | objectTranslations | objects | permissionsets | prompts
+salesforce-service-cloud,204,applications | appointmentSchedulingPolicies | assignmentRules | autoResponseRules | classes | cleanDataServices | email | entitlementProcesses | escalationRules | externalServiceRegistrations | flexipages | flowDefinitions

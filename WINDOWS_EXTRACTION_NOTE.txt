@@ -1,0 +1,8 @@
+This ZIP was rebuilt as a Windows-safe package with no extra top-level wrapper folder.
+
+Recommended extraction path:
+  C:\sfjira
+
+Do not extract into a deeply nested OneDrive/Downloads path because Salesforce report metadata can create long Windows paths.
+
+If Windows Explorer still fails, use 7-Zip or Git Bash unzip.

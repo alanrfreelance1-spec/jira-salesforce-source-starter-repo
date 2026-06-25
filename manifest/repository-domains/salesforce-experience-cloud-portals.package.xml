@@ -1,0 +1,188 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Package xmlns="http://soap.sforce.com/2006/04/metadata">
+    <types>
+        <members>ChangePasswordController</members>
+        <members>ChangePasswordControllerTest</members>
+        <members>CommunitiesLandingController</members>
+        <members>CommunitiesLandingControllerTest</members>
+        <members>CommunitiesLoginController</members>
+        <members>CommunitiesLoginControllerTest</members>
+        <members>CommunitiesSelfRegConfirmController</members>
+        <members>CommunitiesSelfRegConfirmControllerTest</members>
+        <members>CommunitiesSelfRegController</members>
+        <members>CommunitiesSelfRegControllerTest</members>
+        <members>ForgotPasswordController</members>
+        <members>ForgotPasswordControllerTest</members>
+        <members>LightningForgotPasswordController</members>
+        <members>LightningForgotPasswordControllerTest</members>
+        <members>LightningLoginFormController</members>
+        <members>LightningLoginFormControllerTest</members>
+        <members>LightningSelfRegisterController</members>
+        <members>LightningSelfRegisterControllerTest</members>
+        <members>MicrobatchSelfRegController</members>
+        <members>MicrobatchSelfRegControllerTest</members>
+        <members>SiteLoginController</members>
+        <members>SiteLoginControllerTest</members>
+        <members>SiteRegisterController</members>
+        <members>SiteRegisterControllerTest</members>
+        <name>ApexClass</name>
+    </types>
+    <types>
+        <members>Default_Alan Jones.audience</members>
+        <members>Default_Alan Rehn.audience</members>
+        <members>Default_Hive.audience</members>
+        <name>Audience</name>
+    </types>
+    <types>
+        <members>forgotPassword</members>
+        <members>loginForm</members>
+        <members>selfRegister</members>
+        <name>AuraDefinitionBundle</name>
+    </types>
+    <types>
+        <members>LEXTHEMINGRecipes.brandingSet</members>
+        <members>LEXTHEMINGRecipes_Blue.brandingSet</members>
+        <name>BrandingSet</name>
+    </types>
+    <types>
+        <members>Internal Zone.community</members>
+        <name>Community</name>
+    </types>
+    <types>
+        <members>googleapis.cspTrustedSite</members>
+        <name>CspTrustedSite</name>
+    </types>
+    <types>
+        <members>standard__Community</members>
+        <members>standard__Sites</members>
+        <name>CustomApplication</name>
+    </types>
+    <types>
+        <members>Account</members>
+        <members>AccountBrand</members>
+        <members>ActiveScratchOrg</members>
+        <members>Individual</members>
+        <members>Lead</members>
+        <members>NetworkMember</members>
+        <members>NetworkMemberChunk</members>
+        <members>ProductCategory</members>
+        <members>Resource__c</members>
+        <members>ScratchOrgInfo</members>
+        <members>ServiceAppointment</members>
+        <members>Site</members>
+        <members>TrialEnvironmentSignup</members>
+        <members>User</members>
+        <members>WebStoreNetwork</members>
+        <name>CustomObject</name>
+    </types>
+    <types>
+        <members>Alan_Jones.site</members>
+        <members>Alan_Rehn.site</members>
+        <members>Hive.site</members>
+        <name>CustomSite</name>
+    </types>
+    <types>
+        <members>Navigation.tab</members>
+        <name>CustomTab</name>
+    </types>
+    <types>
+        <members>unfiled$public/CPasswordlessRegistrationEmailTemplate</members>
+        <members>unfiled$public/CommerceReorderPortalInvitation</members>
+        <members>unfiled$public/CommunityChangePasswordEmailTemplate</members>
+        <members>unfiled$public/CommunityChgEmailVerNewTemplate</members>
+        <members>unfiled$public/CommunityChgEmailVerOldTemplate</members>
+        <members>unfiled$public/CommunityDeviceActEmailTemplate</members>
+        <members>unfiled$public/CommunityForgotPasswordEmailTemplate</members>
+        <members>unfiled$public/CommunityHeadlessForgotPasswordTemplate</members>
+        <members>unfiled$public/CommunityHeadlessRegistrationTemplate</members>
+        <members>unfiled$public/CommunityLockoutEmailTemplate</members>
+        <members>unfiled$public/CommunityVerificationEmailTemplate</members>
+        <members>unfiled$public/CommunityWelcomeEmailTemplate</members>
+        <members>unfiled$public/ExperienceCloudSelfRegMicroBatchSubErrorEmailTemplate</members>
+        <members>unfiled$public/SUPPORTSelfServiceNewUserLoginInformationSAMPLE</members>
+        <members>unfiled$public/SUPPORTSelfServiceResetPasswordSAMPLE</members>
+        <members>unfiled$public/SupportSelfServiceNewLoginandPassword</members>
+        <members>unfiled$public/SupportSelfServiceResetPassword</members>
+        <name>EmailTemplate</name>
+    </types>
+    <types>
+        <members>Hive1.site</members>
+        <members>buildYourOwnLWR.json</members>
+        <members>checkPassword.json</members>
+        <members>error.json</members>
+        <members>forgotPassword.json</members>
+        <members>hive.json</members>
+        <members>home.json</members>
+        <members>languages.json</members>
+        <members>login.json</members>
+        <members>mainAppPage.json</members>
+        <members>newsDetail.json</members>
+        <members>register.json</members>
+        <members>serviceNotAvailable.json</members>
+        <members>tooManyRequests.json</members>
+        <name>ExperienceBundle</name>
+    </types>
+    <types>
+        <members>Navigation.flexipage</members>
+        <name>FlexiPage</name>
+    </types>
+    <types>
+        <members>CommunityMemberLayout-Community Member Layout</members>
+        <name>Layout</name>
+    </types>
+    <types>
+        <members>SFDC_Default_Navigation_Alan_Jones.navigationMenu</members>
+        <members>SFDC_Default_Navigation_Alan_Rehn.navigationMenu</members>
+        <members>SFDC_Default_Navigation_Hive.navigationMenu</members>
+        <name>NavigationMenu</name>
+    </types>
+    <types>
+        <members>Alan Jones.network</members>
+        <members>Alan Rehn.network</members>
+        <members>Hive.network</members>
+        <name>Network</name>
+    </types>
+    <types>
+        <members>Experience_Profile_Manager.permissionset</members>
+        <name>PermissionSet</name>
+    </types>
+    <types>
+        <members>Authenticated Website.profile</members>
+        <members>B2B Reordering Portal Buyer Profile.profile</members>
+        <members>Customer Community Login User.profile</members>
+        <members>Customer Community Plus Login User.profile</members>
+        <members>Customer Community Plus User.profile</members>
+        <members>Customer Community User.profile</members>
+        <members>Customer Portal Manager Custom.profile</members>
+        <members>Customer Portal Manager Standard.profile</members>
+        <members>External Apps Login User.profile</members>
+        <members>High Volume Customer Portal User.profile</members>
+        <members>HighVolumePortal.profile</members>
+        <members>Partner Community Login User.profile</members>
+        <members>Partner Community User.profile</members>
+        <members>PlatformPortal.profile</members>
+        <name>Profile</name>
+    </types>
+    <types>
+        <members>ApexDevNet.remoteSite</members>
+        <name>RemoteSiteSetting</name>
+    </types>
+    <types>
+        <members>NetworkMemberChunk.sharingRules</members>
+        <name>SharingRules</name>
+    </types>
+    <types>
+        <members>SiteSamples</members>
+        <members>SiteStyles</members>
+        <members>clock</members>
+        <members>construction</members>
+        <members>force_logo</members>
+        <members>maintenance</members>
+        <members>poweredby</members>
+        <members>tools</members>
+        <members>unauthorized</members>
+        <members>warning</members>
+        <name>StaticResource</name>
+    </types>
+    <version>67.0</version>
+</Package>

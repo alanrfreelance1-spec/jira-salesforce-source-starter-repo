@@ -1,0 +1,758 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Package xmlns="http://soap.sforce.com/2006/04/metadata">
+    <types>
+        <members>AccountController</members>
+        <members>AccountHandler</members>
+        <members>ApexTypesController</members>
+        <members>ContactController</members>
+        <members>ContactSearch</members>
+        <members>Contacts</members>
+        <members>ContactsTodayController</members>
+        <members>ContactsTodayController_test</members>
+        <members>CustomWrapper</members>
+        <members>EmailManager</members>
+        <members>MyProfilePageController</members>
+        <members>MyProfilePageControllerTest</members>
+        <members>NewAccounts</members>
+        <members>OlderAccountsUtility</members>
+        <members>StringArrayTest</members>
+        <members>TestAccountController</members>
+        <members>TestApexTypeController</members>
+        <members>TestContactController</members>
+        <members>TestEmployeeChangeTrigger</members>
+        <name>ApexClass</name>
+    </types>
+    <types>
+        <members>AccountAddressTrigger</members>
+        <members>AddRelatedRecord</members>
+        <members>CloudNewsTrigger</members>
+        <members>EmployeeChangeTrigger</members>
+        <members>ExampleTrigger</members>
+        <name>ApexTrigger</name>
+    </types>
+    <types>
+        <members>ContactsToday</members>
+        <members>auraEmbeddedLWC</members>
+        <members>defaultTokens</members>
+        <members>setExpId</members>
+        <members>setStartUrl</members>
+        <name>AuraDefinitionBundle</name>
+    </types>
+    <types>
+        <members>Hive_App</members>
+        <members>My_Trailblazer_Journey</members>
+        <members>standard__AllTabSet</members>
+        <members>standard__AppLauncher</members>
+        <members>standard__Approvals</members>
+        <members>standard__Chatter</members>
+        <members>standard__Content</members>
+        <members>standard__DataManager</members>
+        <members>standard__FlowsApp</members>
+        <members>standard__LightningBolt</members>
+        <members>standard__LightningInstrumentation</members>
+        <members>standard__LightningScheduler</members>
+        <members>standard__MSJApp</members>
+        <members>standard__Marketing</members>
+        <members>standard__Optimizer</members>
+        <members>standard__Platform</members>
+        <members>standard__Shield</members>
+        <name>CustomApplication</name>
+    </types>
+    <types>
+        <members>Account</members>
+        <members>AccountBrand</members>
+        <members>AccountCleanInfo</members>
+        <members>AccountContactRelation</members>
+        <members>AccountContactRole</members>
+        <members>AccountTeamMember</members>
+        <members>ActiveScratchOrg</members>
+        <members>Activity</members>
+        <members>Address</members>
+        <members>AiJobRun</members>
+        <members>AlternativePaymentMethod</members>
+        <members>Applicant__c</members>
+        <members>ApprovalSubmission</members>
+        <members>ApprovalSubmissionDetail</members>
+        <members>ApprovalWorkItem</members>
+        <members>Archived_Metric__c</members>
+        <members>Asset</members>
+        <members>AssetAction</members>
+        <members>AssetActionSource</members>
+        <members>AssetRelationship</members>
+        <members>AssetStatePeriod</members>
+        <members>AssistantProgress</members>
+        <members>AssociatedLocation</members>
+        <members>AuthorizationForm</members>
+        <members>AuthorizationFormConsent</members>
+        <members>AuthorizationFormDataUse</members>
+        <members>AuthorizationFormText</members>
+        <members>Bulk_Mail__c</members>
+        <members>BusinessBrand</members>
+        <members>BuyerGroup</members>
+        <members>CardPaymentMethod</members>
+        <members>CartCheckoutSession</members>
+        <members>CartDeliveryGroup</members>
+        <members>CartDeliveryGroupMethod</members>
+        <members>CartDeliveryGroupMethodAdj</members>
+        <members>CartItem</members>
+        <members>CartItemPriceAdjustment</members>
+        <members>CartRelatedItem</members>
+        <members>CartTax</members>
+        <members>CartValidationOutput</members>
+        <members>ChangeRequest</members>
+        <members>ChangeRequestRelatedIssue</members>
+        <members>ChangeRequestRelatedItem</members>
+        <members>ChannelProgram</members>
+        <members>ChannelProgramLevel</members>
+        <members>ChannelProgramMember</members>
+        <members>ChatterActivity</members>
+        <members>Cloud_News__e</members>
+        <members>CollaborationGroup</members>
+        <members>CollaborationGroupMember</members>
+        <members>CommSubscription</members>
+        <members>CommSubscriptionChannelType</members>
+        <members>CommSubscriptionConsent</members>
+        <members>CommSubscriptionTiming</members>
+        <members>ConsumptionRate</members>
+        <members>ConsumptionSchedule</members>
+        <members>Contact</members>
+        <members>ContactCleanInfo</members>
+        <members>ContactPointAddress</members>
+        <members>ContactPointConsent</members>
+        <members>ContactPointEmail</members>
+        <members>ContactPointPhone</members>
+        <members>ContactPointTypeConsent</members>
+        <members>ContactRequest</members>
+        <members>ContentDocument</members>
+        <members>ContentVersion</members>
+        <members>ConvEntryRelatedRecordCopy</members>
+        <members>ConversationEntryCopy</members>
+        <members>Coupon</members>
+        <members>CouponCodeRedemption</members>
+        <members>Customer</members>
+        <members>DandBCompany</members>
+        <members>DataMaskCustomValueLibrary</members>
+        <members>DataUseLegalBasis</members>
+        <members>DataUsePurpose</members>
+        <members>DelegatedAccount</members>
+        <members>DeliveryEstimationSetup</members>
+        <members>DevopsActivityLog</members>
+        <members>DevopsEnvironment</members>
+        <members>DevopsRequestInfo</members>
+        <members>DigitalWallet</members>
+        <members>Discovery__c</members>
+        <members>DuplicateRecordItem</members>
+        <members>DuplicateRecordSet</members>
+        <members>EmailMessage</members>
+        <members>Employee__c</members>
+        <members>EngagementChannelType</members>
+        <members>EngagementChannelWorkType</members>
+        <members>Enhancement_Request__c</members>
+        <members>ExchangeUserMapping</members>
+        <members>ExpressionFilter</members>
+        <members>ExpressionFilterCriteria</members>
+        <members>ExtlRecShrStagedRecord</members>
+        <members>FeedItem</members>
+        <members>FinanceBalanceSnapshot</members>
+        <members>FinanceTransaction</members>
+        <members>FlowOrchestrationInstance</members>
+        <members>FlowOrchestrationLog</members>
+        <members>FlowOrchestrationStageInstance</members>
+        <members>FlowOrchestrationStepInstance</members>
+        <members>FlowOrchestrationVersion</members>
+        <members>FlowOrchestrationWorkItem</members>
+        <members>Idea</members>
+        <members>Image</members>
+        <members>Individual</members>
+        <members>Interviewer__c</members>
+        <members>InventoryItemReservation</members>
+        <members>InventoryReservation</members>
+        <members>LearningAssignment</members>
+        <members>LearningAssignmentProgress</members>
+        <members>LearningItem</members>
+        <members>LearningLinkProgress</members>
+        <members>LegalEntity</members>
+        <members>Location</members>
+        <members>LocationGroup</members>
+        <members>LocationGroupAssignment</members>
+        <members>LocationShippingCarrierMethod</members>
+        <members>MLModel</members>
+        <members>MLModelFactor</members>
+        <members>MLModelFactorComponent</members>
+        <members>Macro</members>
+        <members>MacroAction</members>
+        <members>MacroInstruction</members>
+        <members>MacroUsage</members>
+        <members>MessagingEndUser</members>
+        <members>MessagingSession</members>
+        <members>NamespaceRegistry</members>
+        <members>OperatingHours</members>
+        <members>OperatingHoursHoliday</members>
+        <members>OrgDeleteRequest</members>
+        <members>OrgMetricScanResult</members>
+        <members>OrgMetricScanSummary</members>
+        <members>PartnerFundAllocation</members>
+        <members>PartnerFundClaim</members>
+        <members>PartnerFundRequest</members>
+        <members>PartnerMarketingBudget</members>
+        <members>PartnerRole</members>
+        <members>PartyConsent</members>
+        <members>Payment</members>
+        <members>PaymentAuthAdjustment</members>
+        <members>PaymentAuthorization</members>
+        <members>PaymentCredit</members>
+        <members>PaymentCreditLinePayment</members>
+        <members>PaymentCreditTransaction</members>
+        <members>PaymentGateway</members>
+        <members>PaymentGroup</members>
+        <members>PaymentMethod</members>
+        <members>Position__c</members>
+        <members>PrivacyJobSession</members>
+        <members>PrivacyRTBFRequest</members>
+        <members>Problem</members>
+        <members>ProblemRelatedItem</members>
+        <members>ProcessException</members>
+        <members>Promotion</members>
+        <members>PromotionLineItemRule</members>
+        <members>PromotionMarketSegment</members>
+        <members>PromotionQualifier</members>
+        <members>PromotionSegment</members>
+        <members>PromotionSegmentBuyerGroup</members>
+        <members>PromotionTarget</members>
+        <members>PromotionTier</members>
+        <members>PromptAction</members>
+        <members>PromptError</members>
+        <members>Provider__c</members>
+        <members>QuickText</members>
+        <members>QuickTextUsage</members>
+        <members>Recommendation</members>
+        <members>RecordAction</members>
+        <members>RecordMergeHistory</members>
+        <members>Refund</members>
+        <members>RefundLinePayment</members>
+        <members>Scorecard</members>
+        <members>ScorecardAssociation</members>
+        <members>ScorecardMetric</members>
+        <members>ScratchOrgInfo</members>
+        <members>SearchRecentQuery</members>
+        <members>SecurityHealthCheckAlertRecipient</members>
+        <members>SecurityHealthCheckResult</members>
+        <members>Seller</members>
+        <members>SfdcPartnerSbscrOffer</members>
+        <members>SfdcPartnerSbscrOfferItem</members>
+        <members>Shift</members>
+        <members>ShiftEngagementChannel</members>
+        <members>ShiftWorkTopic</members>
+        <members>Shipment</members>
+        <members>ShipmentItem</members>
+        <members>ShippingCarrier</members>
+        <members>ShippingCarrierMethod</members>
+        <members>ShippingConfigurationSet</members>
+        <members>ShippingRateArea</members>
+        <members>ShippingRateGroup</members>
+        <members>SkillRequirement</members>
+        <members>SlackChannelRelatedRecord</members>
+        <members>SocialPersona</members>
+        <members>Solution</members>
+        <members>StandardShippingRate</members>
+        <members>Sticker__c</members>
+        <members>StreamActivityAccess</members>
+        <members>StreamingChannel</members>
+        <members>Supply__c</members>
+        <members>TableauHostMapping</members>
+        <members>Task</members>
+        <members>TimeSlot</members>
+        <members>Topic</members>
+        <members>TopicAssignment</members>
+        <members>TrialEnvironmentSignup</members>
+        <members>User</members>
+        <members>UserCapabilityPreference</members>
+        <members>UserDevopsPreference</members>
+        <members>UserExternalCredential</members>
+        <members>UserLocalWebServerIdentity</members>
+        <members>UserPrioritizedRecord</members>
+        <members>UserProvisioningRequest</members>
+        <members>VoiceCall</members>
+        <members>Waitlist</members>
+        <members>WaitlistParticipant</members>
+        <members>WaitlistWorkType</members>
+        <members>WebCart</members>
+        <members>WebCartAdjustmentBasis</members>
+        <members>WebCartAdjustmentGroup</members>
+        <members>WebCartCredit</members>
+        <members>WebStore</members>
+        <members>WebStoreBuyerGroup</members>
+        <members>WebStoreCatalog</members>
+        <members>WebStoreInventorySource</members>
+        <members>WorkPlan</members>
+        <members>WorkPlanTemplate</members>
+        <members>WorkPlanTemplateEntry</members>
+        <members>WorkStep</members>
+        <members>WorkStepTemplate</members>
+        <members>WorkType</members>
+        <members>WorkTypeGroup</members>
+        <members>WorkTypeGroupMember</members>
+        <members>WorkflowSLAAction</members>
+        <name>CustomObject</name>
+    </types>
+    <types>
+        <members>Apex.tab</members>
+        <members>Aura_Interoperability.tab</members>
+        <members>Discovery__c.tab</members>
+        <members>Dynamic_Interactions.tab</members>
+        <members>Employee__c.tab</members>
+        <members>Light_DOM.tab</members>
+        <members>MyData.tab</members>
+        <members>Parent_to_Child.tab</members>
+        <members>Provider__c.tab</members>
+        <members>Refresh_View.tab</members>
+        <members>Sticker__c.tab</members>
+        <members>Supply__c.tab</members>
+        <members>Top_Accounts_and_Opportunities.tab</members>
+        <members>X3rd_Party_Libs.tab</members>
+        <name>CustomTab</name>
+    </types>
+    <types>
+        <members>Discount_Request_Responses</members>
+        <members>Discount_Request_Responses/Discount_Approved</members>
+        <members>Discount_Request_Responses/Discount_Rejected</members>
+        <members>unfiled$public/Account_Change_1680196352964</members>
+        <members>unfiled$public/New_Enhancement_Request</members>
+        <members>unfiled$public/SchedulerPaymentApptCancellationEmailTemplate</members>
+        <members>unfiled$public/SchedulerPaymentApptConfirmationEmailTemplate</members>
+        <members>unfiled$public/SchedulerPaymentApptConfirmationEmailTemplateForGuest</members>
+        <members>unfiled$public/SchedulerPaymentReminderEmailTemplate</members>
+        <members>unfiled$public/SchedulerUnauthenticatedUserEngagementChannelEmailTemplateForAmazonChime</members>
+        <members>unfiled$public/SchedulerUnauthenticatedUserEngagementChannelEmailTemplateForThirdParty</members>
+        <name>EmailTemplate</name>
+    </types>
+    <types>
+        <members>AdvertisingInventoryCalendar_UtilityBar.flexipage</members>
+        <members>Apex.flexipage</members>
+        <members>Aura_Interoperability.flexipage</members>
+        <members>ContactCenter_UtilityBar.flexipage</members>
+        <members>Contact_Record_Page.flexipage</members>
+        <members>CrisisCenter_UtilityBar.flexipage</members>
+        <members>DataGovernanceConsole_UtilityBar.flexipage</members>
+        <members>Dynamic_Interactions.flexipage</members>
+        <members>FlowsApp_UtilityBar.flexipage</members>
+        <members>Hive_App_UtilityBar.flexipage</members>
+        <members>Hive_Provider_Home_Page.flexipage</members>
+        <members>Home_Page_Default.flexipage</members>
+        <members>Home_Page_Default1.flexipage</members>
+        <members>Home_Page_Default2.flexipage</members>
+        <members>Home_Page_Default3.flexipage</members>
+        <members>Light_DOM.flexipage</members>
+        <members>MyData.flexipage</members>
+        <members>My_Trailblazer_Journey_UtilityBar.flexipage</members>
+        <members>New_Account_Page.flexipage</members>
+        <members>New_Home_Page.flexipage</members>
+        <members>Parent_to_Child.flexipage</members>
+        <members>Refresh_View.flexipage</members>
+        <members>Top_Accounts_and_Opportunities.flexipage</members>
+        <members>X3rd_Party_Libs.flexipage</members>
+        <name>FlexiPage</name>
+    </types>
+    <types>
+        <members>Add_VIP_to_Description</members>
+        <members>Bank_Account_Records</members>
+        <members>Closed_Won_Opportunities</members>
+        <members>Convert_to_Customer</members>
+        <members>Copy_Account_Phone_to_New_Contact</members>
+        <members>Create_Follow_Up_on_New_Prospect</members>
+        <members>Create_Follow_Up_with_Decision_Maker</members>
+        <members>New_Bot_Opp</members>
+        <members>Post_to_Chatter</members>
+        <members>Post_to_Chatter_on_Account_Change</members>
+        <members>Provider</members>
+        <members>Send_Email_on_Account_Change</members>
+        <members>Set_Shipping_Address</members>
+        <members>Weekly_Check_for_Contacts</members>
+        <name>Flow</name>
+    </types>
+    <types>
+        <members>Region.globalValueSet</members>
+        <name>GlobalValueSet</name>
+    </types>
+    <types>
+        <members>VPs.group</members>
+        <name>Group</name>
+    </types>
+    <types>
+        <members>Account-Account %28Marketing%29 Layout</members>
+        <members>Account-Account %28Support%29 Layout</members>
+        <members>Account-Account Layout</members>
+        <members>Account-Customer Account Layout</members>
+        <members>Account-Partner Account Layout</members>
+        <members>AccountBrand-Account Brand Layout</members>
+        <members>AccountContactRelation-Account Contact Relationship Layout</members>
+        <members>AccountTeamMember-Account Team Member Layout</members>
+        <members>AlternativePaymentMethod-Alternative Payment Method Layout</members>
+        <members>Applicant__c-Applicant Layout</members>
+        <members>Archived_Metric__c-Archived Metric Layout</members>
+        <members>Asset-Asset Layout</members>
+        <members>AssetAction-Asset Action Layout</members>
+        <members>AssetActionSource-Asset Action Source Layout</members>
+        <members>AssetRelationship-Asset Relationship Layout</members>
+        <members>AssetStatePeriod-Asset State Period Layout</members>
+        <members>AuthorizationForm-Authorization Form Layout</members>
+        <members>AuthorizationFormConsent-Authorization Form Consent Layout</members>
+        <members>AuthorizationFormDataUse-Authorization Form Data Use Layout</members>
+        <members>AuthorizationFormText-Authorization Form Text Layout</members>
+        <members>Bulk_Mail__c-Bulk Mail Layout</members>
+        <members>BusinessBrand-Business Brand Layout</members>
+        <members>CardPaymentMethod-Card Payment Method Layout</members>
+        <members>CartCheckoutSession-Cart Checkout Session Layout</members>
+        <members>CartDeliveryGroup-Cart Delivery Group Layout</members>
+        <members>CartDeliveryGroupMethod-Cart Delivery Group Method Layout</members>
+        <members>CartItem-Cart Item Layout</members>
+        <members>CartTax-Cart Tax Layout</members>
+        <members>CartValidationOutput-Cart Validation Output Layout</members>
+        <members>ConsumptionRate-Consumption Rate Layout</members>
+        <members>ConsumptionSchedule-Consumption Schedule Layout</members>
+        <members>Contact-Contact %28Marketing%29 Layout</members>
+        <members>Contact-Contact %28Support%29 Layout</members>
+        <members>Contact-Contact Layout</members>
+        <members>ContactPointAddress-Contact Point Address Layout</members>
+        <members>ContactPointEmail-Contact Point Email Layout</members>
+        <members>ContactPointPhone-Contact Point Phone Layout</members>
+        <members>ContactPointTypeConsent-Contact Point Type Consent Layout</members>
+        <members>ContentVersion-Content Version Layout</members>
+        <members>Customer-Customer Layout</members>
+        <members>DandBCompany-D%26B Company Layout</members>
+        <members>DataUseLegalBasis-Data Use Legal Basis Layout</members>
+        <members>DataUsePurpose-Data Use Purpose Layout</members>
+        <members>DelegatedAccount-External Managed Account Layout</members>
+        <members>DigitalWallet-Digital Wallet Layout</members>
+        <members>Discovery__c-Discovery Layout</members>
+        <members>DuplicateRecordSet-Duplicate Record Set Layout</members>
+        <members>EmailMessage-Email Message Layout</members>
+        <members>Employee__c-Employee Layout</members>
+        <members>EngagementChannelType-Engagement Channel Type Layout</members>
+        <members>Enhancement_Request__c-Enhancement Request Layout</members>
+        <members>FeedItem-Feed Item Layout</members>
+        <members>FinanceBalanceSnapshot-Finance Balance Snapshot Layout</members>
+        <members>FinanceTransaction-Finance Transaction Layout</members>
+        <members>FlowInterview-Flow Interview Layout</members>
+        <members>Global-Global Layout</members>
+        <members>Idea-Idea Layout</members>
+        <members>Individual-Individual Layout</members>
+        <members>Interviewer__c-Interviewer Layout</members>
+        <members>LegalEntity-Legal Entity Layout</members>
+        <members>Macro-Macro Layout</members>
+        <members>OperatingHours-Operating Hours Layout</members>
+        <members>Payment-Payment Layout</members>
+        <members>PaymentAuthAdjustment-Payment Authorization Adjustment Layout</members>
+        <members>PaymentAuthorization-Payment Authorization Layout</members>
+        <members>PaymentGateway-Payment Gateway Layout</members>
+        <members>PaymentGatewayLog-Payment Gateway Log Layout</members>
+        <members>PaymentGroup-Payment Group Layout</members>
+        <members>Position__c-Position Layout</members>
+        <members>ProcessException-Process Exception Layout</members>
+        <members>Provider__c-Provider Layout</members>
+        <members>QuickText-Quick Text Layout</members>
+        <members>Refund-Refund Layout</members>
+        <members>RefundLinePayment-Refund Line Payment Layout</members>
+        <members>Scorecard-Scorecard Layout</members>
+        <members>ScorecardAssociation-Scorecard Association Layout</members>
+        <members>ScorecardMetric-Scorecard Metric Layout</members>
+        <members>Seller-Seller Layout</members>
+        <members>Shift-Shift Layout</members>
+        <members>SkillRequirement-Skill Requirement Layout</members>
+        <members>SocialPersona-Social Persona Layout</members>
+        <members>Solution-Solution Layout</members>
+        <members>Sticker__c-Sticker Layout</members>
+        <members>Supply__c-Supply Layout</members>
+        <members>Task-Task Layout</members>
+        <members>ThreatDetectionFeedback-Threat Detection Feedback Layout</members>
+        <members>TimeSlot-Time Slot Layout</members>
+        <members>User-User Layout</members>
+        <members>UserAlt-User Profile Layout</members>
+        <members>UserProvAccount-User Provisioning Account Layout</members>
+        <members>UserProvisioningLog-User Provisioning Log Layout</members>
+        <members>UserProvisioningRequest-User Provisioning Request Layout</members>
+        <members>WebCart-Cart Layout</members>
+        <members>WebCartAdjustmentBasis-Cart Adjustment Basis Layout</members>
+        <members>WebCartAdjustmentGroup-Cart Adjustment Group Layout</members>
+        <members>WebStoreConfig-Web Store Configuration Layout</members>
+        <members>WorkPlan-Work Plan Layout</members>
+        <members>WorkPlanTemplate-Work Plan Template Layout</members>
+        <members>WorkPlanTemplateEntry-Work Plan Template Entry Layout</members>
+        <members>WorkStep-Work Step Layout</members>
+        <members>WorkStepTemplate-Work Step Template Layout</members>
+        <members>WorkType-Work Type Layout</members>
+        <members>WorkTypeGroup-Work Type Group Layout</members>
+        <members>WorkTypeGroupMember-Work Type Group Member Layout</members>
+        <name>Layout</name>
+    </types>
+    <types>
+        <members>apexStaticSchema</members>
+        <members>chartBar</members>
+        <members>clock</members>
+        <members>contactInfo</members>
+        <members>contactList</members>
+        <members>contactListItem</members>
+        <members>contactListItemBubbling</members>
+        <members>contactTile</members>
+        <members>cssLibrary</members>
+        <members>customDataTypes</members>
+        <members>data</members>
+        <members>detail</members>
+        <members>editRecordScreenAction</members>
+        <members>errorPanel</members>
+        <members>libsChartjs</members>
+        <members>libsD3</members>
+        <members>libsFullCalendar</members>
+        <members>lightDomQuery</members>
+        <members>lightDomQueryChild</members>
+        <members>list</members>
+        <members>myModal</members>
+        <members>navigateToRecordHeadlessAction</members>
+        <members>paginator</members>
+        <members>recordEditFormDynamicContact</members>
+        <members>recordEditFormStaticContact</members>
+        <members>recordFormDynamicContact</members>
+        <members>recordFormStaticContact</members>
+        <members>recordViewFormDynamicContact</members>
+        <members>recordViewFormStaticContact</members>
+        <members>tile</members>
+        <members>viewSource</members>
+        <name>LightningComponentBundle</name>
+    </types>
+    <types>
+        <members>Bulk_Mail_Read_Access.permissionset</members>
+        <members>Delete_Accounts.permissionset</members>
+        <members>Marketing_Email_Integration_User.permissionset</members>
+        <members>Provider_object_access.permissionset</members>
+        <members>sfdcInternalInt__sfdc_nc_constraints_engine_deploy.permissionset</members>
+        <members>sfdcInternalInt__sfdc_scrt2.permissionset</members>
+        <name>PermissionSet</name>
+    </types>
+    <types>
+        <members>Admin.profile</members>
+        <members>Alan Jones Profile.profile</members>
+        <members>Alan Rehn Profile.profile</members>
+        <members>Anypoint Integration.profile</members>
+        <members>Chatter External User.profile</members>
+        <members>Chatter Free User.profile</members>
+        <members>Chatter Moderator User.profile</members>
+        <members>Cross Org Data Proxy User.profile</members>
+        <members>Custom%3A Marketing Profile.profile</members>
+        <members>Custom%3A Support Profile.profile</members>
+        <members>External Identity User.profile</members>
+        <members>Force%2Ecom - App Subscription User.profile</members>
+        <members>Force%2Ecom - Free User.profile</members>
+        <members>Gold Partner User.profile</members>
+        <members>Guest License User.profile</members>
+        <members>Hive Profile.profile</members>
+        <members>Identity User.profile</members>
+        <members>Marketing Email Integration User.profile</members>
+        <members>MarketingProfile.profile</members>
+        <members>Partner App Subscription User.profile</members>
+        <members>Read Only.profile</members>
+        <members>Silver Partner User.profile</members>
+        <members>SolutionManager.profile</members>
+        <members>Standard Profile - No Acct Delete.profile</members>
+        <members>Standard.profile</members>
+        <members>StandardAul.profile</members>
+        <members>Support User.profile</members>
+        <members>Work%2Ecom Only User.profile</members>
+        <name>Profile</name>
+    </types>
+    <types>
+        <members>Accounts_Receivable.role</members>
+        <members>CEO.role</members>
+        <members>CFO.role</members>
+        <members>COO.role</members>
+        <members>CustomerSupportInternational.role</members>
+        <members>CustomerSupportNorthAmerica.role</members>
+        <members>Customer_Support_Director.role</members>
+        <members>Customer_Support_Rep.role</members>
+        <members>Manager.role</members>
+        <members>MarketingTeam.role</members>
+        <members>Recruiter.role</members>
+        <members>SF_Admin.role</members>
+        <members>VPMarketing.role</members>
+        <name>Role</name>
+    </types>
+    <types>
+        <members>Account.sharingRules</members>
+        <members>AccountBrand.sharingRules</members>
+        <members>ActiveScratchOrg.sharingRules</members>
+        <members>ActivityRecurrence2.sharingRules</members>
+        <members>ActivityRecurrence2Exception.sharingRules</members>
+        <members>AiJobRun.sharingRules</members>
+        <members>AlternativePaymentMethod.sharingRules</members>
+        <members>Applicant__c.sharingRules</members>
+        <members>ApprovalSubmission.sharingRules</members>
+        <members>Archived_Metric__c.sharingRules</members>
+        <members>Asset.sharingRules</members>
+        <members>AssistantInteraction.sharingRules</members>
+        <members>AssistantProgress.sharingRules</members>
+        <members>AssistantRecommendation.sharingRules</members>
+        <members>AuthorizationForm.sharingRules</members>
+        <members>AuthorizationFormConsent.sharingRules</members>
+        <members>AuthorizationFormDataUse.sharingRules</members>
+        <members>Bulk_Mail__c.sharingRules</members>
+        <members>BusinessBrand.sharingRules</members>
+        <members>BuyerGroup.sharingRules</members>
+        <members>CalendarModel.sharingRules</members>
+        <members>CalendarView.sharingRules</members>
+        <members>ChangeRequest.sharingRules</members>
+        <members>ChannelProgram.sharingRules</members>
+        <members>CommSubscription.sharingRules</members>
+        <members>CommSubscriptionChannelType.sharingRules</members>
+        <members>CommSubscriptionConsent.sharingRules</members>
+        <members>CommerceJobStatus.sharingRules</members>
+        <members>ComponentResponseCache.sharingRules</members>
+        <members>ConsumptionSchedule.sharingRules</members>
+        <members>Contact.sharingRules</members>
+        <members>ContactPointConsent.sharingRules</members>
+        <members>ContactPointTypeConsent.sharingRules</members>
+        <members>ContactRequest.sharingRules</members>
+        <members>ConvCoachingRecommendation.sharingRules</members>
+        <members>ConvEntryRelatedRecordCopy.sharingRules</members>
+        <members>ConversationEntryCopy.sharingRules</members>
+        <members>Coupon.sharingRules</members>
+        <members>CouponCodeRedemption.sharingRules</members>
+        <members>Customer.sharingRules</members>
+        <members>DataMaskCustomValueLibrary.sharingRules</members>
+        <members>DataUseLegalBasis.sharingRules</members>
+        <members>DataUsePurpose.sharingRules</members>
+        <members>DelegatedAccount.sharingRules</members>
+        <members>DeliveryEstimationSetup.sharingRules</members>
+        <members>DevopsActivityLog.sharingRules</members>
+        <members>DevopsEnvironment.sharingRules</members>
+        <members>DevopsRequestInfo.sharingRules</members>
+        <members>Discovery__c.sharingRules</members>
+        <members>Employee__c.sharingRules</members>
+        <members>EngagementChannelType.sharingRules</members>
+        <members>Enhancement_Request__c.sharingRules</members>
+        <members>ExchangeUserMapping.sharingRules</members>
+        <members>FinanceBalanceSnapshot.sharingRules</members>
+        <members>FinanceTransaction.sharingRules</members>
+        <members>FlowInterview.sharingRules</members>
+        <members>FlowInterviewLog.sharingRules</members>
+        <members>FlowOrchestrationInstance.sharingRules</members>
+        <members>FlowOrchestrationStageInstance.sharingRules</members>
+        <members>FlowOrchestrationStepInstance.sharingRules</members>
+        <members>FlowOrchestrationWorkItem.sharingRules</members>
+        <members>FlowRecord.sharingRules</members>
+        <members>FlowTestResult.sharingRules</members>
+        <members>Image.sharingRules</members>
+        <members>Individual.sharingRules</members>
+        <members>Interviewer__c.sharingRules</members>
+        <members>InventoryReservation.sharingRules</members>
+        <members>LearningItem.sharingRules</members>
+        <members>LegalEntity.sharingRules</members>
+        <members>ListEmail.sharingRules</members>
+        <members>Location.sharingRules</members>
+        <members>LocationGroup.sharingRules</members>
+        <members>LocationShippingCarrierMethod.sharingRules</members>
+        <members>Macro.sharingRules</members>
+        <members>MacroUsage.sharingRules</members>
+        <members>MessagingEndUser.sharingRules</members>
+        <members>MessagingSession.sharingRules</members>
+        <members>NotifDeliveryUserPref.sharingRules</members>
+        <members>OperatingHours.sharingRules</members>
+        <members>OrgDeleteRequest.sharingRules</members>
+        <members>PartnerFundAllocation.sharingRules</members>
+        <members>PartnerFundClaim.sharingRules</members>
+        <members>PartnerFundRequest.sharingRules</members>
+        <members>PartnerMarketingBudget.sharingRules</members>
+        <members>PartyConsent.sharingRules</members>
+        <members>Position__c.sharingRules</members>
+        <members>PrivacyJobSession.sharingRules</members>
+        <members>PrivacyObjectSession.sharingRules</members>
+        <members>PrivacyRTBFRequest.sharingRules</members>
+        <members>PrivacySessionRecordFailure.sharingRules</members>
+        <members>Problem.sharingRules</members>
+        <members>ProcessException.sharingRules</members>
+        <members>Promotion.sharingRules</members>
+        <members>PromotionLineItemRule.sharingRules</members>
+        <members>PromotionSegment.sharingRules</members>
+        <members>PromptAction.sharingRules</members>
+        <members>PromptError.sharingRules</members>
+        <members>Provider__c.sharingRules</members>
+        <members>QuickText.sharingRules</members>
+        <members>QuickTextUsage.sharingRules</members>
+        <members>RecordMergeHistory.sharingRules</members>
+        <members>RetentionStoreUsage.sharingRules</members>
+        <members>Scorecard.sharingRules</members>
+        <members>ScratchOrgInfo.sharingRules</members>
+        <members>SearchRecentQuery.sharingRules</members>
+        <members>Seller.sharingRules</members>
+        <members>SfdcPartnerSbscrOffer.sharingRules</members>
+        <members>Shift.sharingRules</members>
+        <members>Shipment.sharingRules</members>
+        <members>ShippingCarrier.sharingRules</members>
+        <members>ShippingCarrierMethod.sharingRules</members>
+        <members>ShippingConfigurationSet.sharingRules</members>
+        <members>SiqUserBlacklist.sharingRules</members>
+        <members>StagedInviteeEmail.sharingRules</members>
+        <members>Sticker__c.sharingRules</members>
+        <members>StreamActivityAccess.sharingRules</members>
+        <members>StreamingChannel.sharingRules</members>
+        <members>TableauHostMapping.sharingRules</members>
+        <members>TodayGoal.sharingRules</members>
+        <members>TrialEnvironmentSignup.sharingRules</members>
+        <members>User.sharingRules</members>
+        <members>UserAppMenuCustomization.sharingRules</members>
+        <members>UserCapabilityPreference.sharingRules</members>
+        <members>UserDefinedLabel.sharingRules</members>
+        <members>UserDefinedLabelAssignment.sharingRules</members>
+        <members>UserDevopsPreference.sharingRules</members>
+        <members>UserEmailPreferredPerson.sharingRules</members>
+        <members>UserExternalCredential.sharingRules</members>
+        <members>UserLocalWebServerIdentity.sharingRules</members>
+        <members>UserPrioritizedRecord.sharingRules</members>
+        <members>UserProvisioningRequest.sharingRules</members>
+        <members>VoiceCall.sharingRules</members>
+        <members>Waitlist.sharingRules</members>
+        <members>WebCart.sharingRules</members>
+        <members>WebStore.sharingRules</members>
+        <members>WorkPlan.sharingRules</members>
+        <members>WorkPlanTemplate.sharingRules</members>
+        <members>WorkStepTemplate.sharingRules</members>
+        <members>WorkType.sharingRules</members>
+        <members>WorkTypeGroup.sharingRules</members>
+        <members>WorkflowSLAAction.sharingRules</members>
+        <name>SharingRules</name>
+    </types>
+    <types>
+        <members>AccountContactMultiRoles.standardValueSet</members>
+        <members>AccountContactRole.standardValueSet</members>
+        <members>AccountOwnership.standardValueSet</members>
+        <members>AccountRating.standardValueSet</members>
+        <members>AccountType.standardValueSet</members>
+        <members>AssetStatus.standardValueSet</members>
+        <members>ContactRole.standardValueSet</members>
+        <members>FiscalYearPeriodPrefix.standardValueSet</members>
+        <members>FiscalYearQuarterName.standardValueSet</members>
+        <members>FiscalYearQuarterPrefix.standardValueSet</members>
+        <members>FulfillmentStatus.standardValueSet</members>
+        <members>FulfillmentType.standardValueSet</members>
+        <members>Industry.standardValueSet</members>
+        <members>PartnerRole.standardValueSet</members>
+        <members>ProcessExceptionCategory.standardValueSet</members>
+        <members>ProcessExceptionPriority.standardValueSet</members>
+        <members>ProcessExceptionSeverity.standardValueSet</members>
+        <members>ProcessExceptionStatus.standardValueSet</members>
+        <members>QuantityUnitOfMeasure.standardValueSet</members>
+        <members>QuickTextCategory.standardValueSet</members>
+        <members>QuickTextChannel.standardValueSet</members>
+        <members>Salutation.standardValueSet</members>
+        <members>SolutionStatus.standardValueSet</members>
+        <members>TaskPriority.standardValueSet</members>
+        <members>TaskStatus.standardValueSet</members>
+        <members>TaskSubject.standardValueSet</members>
+        <members>TaskType.standardValueSet</members>
+        <name>StandardValueSet</name>
+    </types>
+    <types>
+        <members>Account.workflow</members>
+        <members>Enhancement_Request__c.workflow</members>
+        <name>Workflow</name>
+    </types>
+    <version>67.0</version>
+</Package>

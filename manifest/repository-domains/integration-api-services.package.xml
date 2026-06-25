@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Package xmlns="http://soap.sforce.com/2006/04/metadata">
+    <types>
+        <members>LMSVisualforceController</members>
+        <members>TestLMSVisualforceController</members>
+        <name>ApexClass</name>
+    </types>
+    <types>
+        <members>lmsPublisherAuraComponent</members>
+        <members>lmsSubscriberAuraComponent</members>
+        <name>AuraDefinitionBundle</name>
+    </types>
+    <types>
+        <members>https_postman_co.corsWhitelistOrigin</members>
+        <members>https_postman_com.corsWhitelistOrigin</members>
+        <name>CorsWhitelistOrigin</name>
+    </types>
+    <types>
+        <members>ConversationApiLog</members>
+        <members>ConversationApiLogObjSum</members>
+        <members>DevopsEnvironment</members>
+        <members>Promotion</members>
+        <members>PromotionTarget</members>
+        <name>CustomObject</name>
+    </types>
+    <types>
+        <members>ApiAnomalyEventStore-API Anomaly Event Store Layout</members>
+        <members>Space_Station__c-Space Station Layout</members>
+        <members>WebStore-Store Layout</members>
+        <name>Layout</name>
+    </types>
+    <types>
+        <members>apiMethod</members>
+        <members>apiProperty</members>
+        <members>apiSetterGetter</members>
+        <members>datatableInlineEditWithUiApi</members>
+        <members>lmsPublisherWebComponent</members>
+        <members>lmsSubscriberWebComponent</members>
+        <members>miscRestApiCall</members>
+        <name>LightningComponentBundle</name>
+    </types>
+    <types>
+        <members>Record_Selected.messageChannel</members>
+        <name>LightningMessageChannel</name>
+    </types>
+    <types>
+        <members>Bank.namedCredential</members>
+        <name>NamedCredential</name>
+    </types>
+    <types>
+        <members>Access_Restricted_UI.permissionset</members>
+        <name>PermissionSet</name>
+    </types>
+    <types>
+        <members>Minimum Access - API Only Integrations.profile</members>
+        <name>Profile</name>
+    </types>
+    <types>
+        <members>ConversationApiLog.sharingRules</members>
+        <name>SharingRules</name>
+    </types>
+    <version>67.0</version>
+</Package>

@@ -1,0 +1,232 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Package xmlns="http://soap.sforce.com/2006/04/metadata">
+    <types>
+        <members>HouseService</members>
+        <name>ApexClass</name>
+    </types>
+    <types>
+        <members>Case.assignmentRules</members>
+        <members>Lead.assignmentRules</members>
+        <name>AssignmentRules</name>
+    </types>
+    <types>
+        <members>Case.autoResponseRules</members>
+        <members>Lead.autoResponseRules</members>
+        <name>AutoResponseRules</name>
+    </types>
+    <types>
+        <members>standard__LightningService</members>
+        <members>standard__QueueManagement</members>
+        <members>standard__Service</members>
+        <members>standard__ServiceConsole</members>
+        <name>CustomApplication</name>
+    </types>
+    <types>
+        <members>AccountTeamMember</members>
+        <members>AppointmentCategory</members>
+        <members>AppointmentInvitation</members>
+        <members>AppointmentInvitee</members>
+        <members>AppointmentScheduleLog</members>
+        <members>AppointmentTopicTimeSlot</members>
+        <members>Asset</members>
+        <members>AssignedResource</members>
+        <members>CartDeliveryGroupMethod</members>
+        <members>Case</members>
+        <members>CaseContactRole</members>
+        <members>CaseMilestone</members>
+        <members>CaseRelatedIssue</members>
+        <members>ContactPointConsent</members>
+        <members>ContactPointTypeConsent</members>
+        <members>ContractLineItem</members>
+        <members>DeliveryEstimationSetup</members>
+        <members>Entitlement</members>
+        <members>EntitlementContact</members>
+        <members>EntityMilestone</members>
+        <members>Event</members>
+        <members>FulfillmentOrderLineItem</members>
+        <members>Incident</members>
+        <members>IncidentRelatedItem</members>
+        <members>Individual</members>
+        <members>MessagingSession</members>
+        <members>OpportunityLineItem</members>
+        <members>OrderItem</members>
+        <members>PartyConsent</members>
+        <members>ProblemIncident</members>
+        <members>ProcessException</members>
+        <members>Provider__c</members>
+        <members>QuoteLineItem</members>
+        <members>ResourceAbsence</members>
+        <members>ResourcePreference</members>
+        <members>Resource__c</members>
+        <members>Resources__c</members>
+        <members>ReturnOrder</members>
+        <members>ServiceAppointment</members>
+        <members>ServiceAppointmentAttendee</members>
+        <members>ServiceContract</members>
+        <members>ServiceResource</members>
+        <members>ServiceResourceSkill</members>
+        <members>ServiceTerritory</members>
+        <members>ServiceTerritoryMember</members>
+        <members>ServiceTerritoryWorkType</members>
+        <members>SfdcPartnerSbscrOffer</members>
+        <members>Shift</members>
+        <members>ShiftWorkTopic</members>
+        <members>StreamActivityAccess</members>
+        <members>Task</members>
+        <members>TimeSlot</members>
+        <members>VoiceCall</members>
+        <members>Waitlist</members>
+        <members>WaitlistParticipant</members>
+        <members>WaitlistServiceResource</members>
+        <members>WorkOrder</members>
+        <members>WorkOrderLineItem</members>
+        <members>WorkType</members>
+        <name>CustomObject</name>
+    </types>
+    <types>
+        <members>Data_Service.tab</members>
+        <members>Message_Service.tab</members>
+        <members>Resource__c.tab</members>
+        <name>CustomTab</name>
+    </types>
+    <types>
+        <members>unfiled$public/ModifyAppointmentEmailTemplateWithPaymentInfo</members>
+        <members>unfiled$public/ModifyAppointmentEmailTemplateWithPaymentInfoForGuest</members>
+        <members>unfiled$public/SUPPORTSelfServiceNewCommentNotificationSAMPLE</members>
+        <members>unfiled$public/SchedulerUnauthenticatedUserAppointmentTypeEmailTemplateForAmazonChime</members>
+        <members>unfiled$public/SchedulerUnauthenticatedUserAppointmentTypeEmailTemplateForThirdParty</members>
+        <members>unfiled$public/SupportCaseAssignmentNotification</members>
+        <members>unfiled$public/SupportCaseCreatedPhoneInquiries</members>
+        <members>unfiled$public/SupportCaseCreatedWebInquiries</members>
+        <members>unfiled$public/SupportCaseResponse</members>
+        <members>unfiled$public/SupportEscalatedCaseNotification</members>
+        <members>unfiled$public/SupportEscalatedCaseReassignment</members>
+        <name>EmailTemplate</name>
+    </types>
+    <types>
+        <members>standard case.entitlementProcess</members>
+        <name>EntitlementProcess</name>
+    </types>
+    <types>
+        <members>Case.escalationRules</members>
+        <name>EscalationRules</name>
+    </types>
+    <types>
+        <members>BankService.externalServiceRegistration</members>
+        <name>ExternalServiceRegistration</name>
+    </types>
+    <types>
+        <members>Case_Record_Page.flexipage</members>
+        <members>Data_Service.flexipage</members>
+        <members>LightningService_UtilityBar.flexipage</members>
+        <members>Message_Service.flexipage</members>
+        <members>Resource_Record_Page.flexipage</members>
+        <name>FlexiPage</name>
+    </types>
+    <types>
+        <members>Case_Priority_is_High</members>
+        <members>Clone_Closed_Case</members>
+        <members>Create_Case_for_Contact</members>
+        <members>Daily_High_Priority_Cases</members>
+        <members>Resource_Management</members>
+        <members>Set_Case_Priority</members>
+        <name>Flow</name>
+    </types>
+    <types>
+        <members>AppointmentInvitation-Appointment Invitation Layout</members>
+        <members>AssignedResource-Assigned Resource Layout</members>
+        <members>Case-Case %28Marketing%29 Layout</members>
+        <members>Case-Case %28Sales%29 Layout</members>
+        <members>Case-Case %28Support%29 Layout</members>
+        <members>Case-Case Layout</members>
+        <members>CaseClose-Close Case Layout</members>
+        <members>CaseMilestone-Case Milestone Layout</members>
+        <members>Entitlement-Entitlement Layout</members>
+        <members>EntityMilestone-Object Milestone Layout</members>
+        <members>ResourceAbsence-Resource Absence Layout</members>
+        <members>ResourcePreference-Resource Preference Layout</members>
+        <members>Resource__c-Resource Layout</members>
+        <members>Resources__c-Resources Layout</members>
+        <members>ServiceAppointment-Service Appointment Layout</members>
+        <members>ServiceContract-Service Contract Layout</members>
+        <members>ServiceResource-Service Resource Layout</members>
+        <members>ServiceResourceSkill-Service Resource Skill Layout</members>
+        <members>ServiceTerritory-Service Territory Layout</members>
+        <members>ServiceTerritoryMember-Service Territory Member Layout</members>
+        <name>Layout</name>
+    </types>
+    <types>
+        <members>miscStaticResource</members>
+        <members>resourceLoader</members>
+        <name>LightningComponentBundle</name>
+    </types>
+    <types>
+        <members>Close Case.milestoneType</members>
+        <members>Escalate Case.milestoneType</members>
+        <members>First Response to Customer.milestoneType</members>
+        <name>MilestoneType</name>
+    </types>
+    <types>
+        <members>Product_Support_Tier_1.queue</members>
+        <members>Product_Support_Tier_2.queue</members>
+        <name>Queue</name>
+    </types>
+    <types>
+        <members>InstallationRepairServices.role</members>
+        <members>SVPCustomerServiceSupport.role</members>
+        <members>SVPHumanResources.role</members>
+        <members>VP_of_Services.role</members>
+        <name>Role</name>
+    </types>
+    <types>
+        <members>AppointmentInvitation.sharingRules</members>
+        <members>Case.sharingRules</members>
+        <members>FlowVersionMilestone.sharingRules</members>
+        <members>Incident.sharingRules</members>
+        <members>Resource__c.sharingRules</members>
+        <members>ServiceAppointment.sharingRules</members>
+        <members>ServiceAppointmentAttendee.sharingRules</members>
+        <members>ServiceContract.sharingRules</members>
+        <members>ServiceResource.sharingRules</members>
+        <members>ServiceTerritory.sharingRules</members>
+        <name>SharingRules</name>
+    </types>
+    <types>
+        <members>CaseContactRole.standardValueSet</members>
+        <members>CaseOrigin.standardValueSet</members>
+        <members>CasePriority.standardValueSet</members>
+        <members>CaseReason.standardValueSet</members>
+        <members>CaseStatus.standardValueSet</members>
+        <members>CaseType.standardValueSet</members>
+        <members>EntitlementType.standardValueSet</members>
+        <members>ResourceAbsenceType.standardValueSet</members>
+        <members>ServiceAppointmentStatus.standardValueSet</members>
+        <members>ServiceContractApprovalStatus.standardValueSet</members>
+        <name>StandardValueSet</name>
+    </types>
+    <types>
+        <members>Hive_Foundation_Logo</members>
+        <members>chartJs</members>
+        <members>d3</members>
+        <members>einstein</members>
+        <members>fullCalendar</members>
+        <members>lmsPublisherVisualforce</members>
+        <members>lmsSubscriberVisualforcePostbackAction</members>
+        <members>lmsSubscriberVisualforceRemoting</members>
+        <members>lmsvf</members>
+        <members>main</members>
+        <members>sampleExternalResource</members>
+        <members>sampleJavascript</members>
+        <members>sampleStylesheet</members>
+        <members>style</members>
+        <members>templates</members>
+        <members>trailhead_characters</members>
+        <members>trailhead_logo</members>
+        <name>StaticResource</name>
+    </types>
+    <types>
+        <members>Case.workflow</members>
+        <name>Workflow</name>
+    </types>
+    <version>67.0</version>
+</Package>
